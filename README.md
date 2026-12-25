@@ -2,7 +2,10 @@
 
 A full-stack campus placement management platform connecting **students, recruiters, and placement cells** — job postings, eligibility filtering, application pipelines, resume parsing with ATS scoring, placement drives, and real-time notifications.
 
-🔗 **Live Demo:** [https://placement-hub-gaurav-singh-s-projects1.vercel.app](https://placement-hub-gaurav-singh-s-projects1.vercel.app)
+🔗 **Live Demo:** [placement-hub-kohl.vercel.app](https://placement-hub-kohl.vercel.app) (alias: [placement-hub-gaurav-singh-s-projects1.vercel.app](https://placement-hub-gaurav-singh-s-projects1.vercel.app))
+
+![PlacementHub — desktop](screenshots/desktop.png)
+![PlacementHub — mobile](screenshots/mobile.png)
 
 ---
 
@@ -62,6 +65,8 @@ placement-platform/
 ├── packages/
 │   └── shared/       # Shared types/validation
 ├── render.yaml       # Render Blueprint (API service + env contract)
+├── docker-compose.yml
+├── screenshots/      # desktop.png + mobile.png (captured from the live site)
 └── package.json      # npm workspaces + root scripts
 ```
 
