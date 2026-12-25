@@ -27,9 +27,9 @@ export default function Home() {
       </header>
 
       <main>
-        <section className="mx-auto max-w-7xl px-4 py-24">
+        <section className="mx-auto max-w-7xl px-4 py-12 sm:py-24">
           <div className="text-center">
-            <h1 className="text-5xl font-bold tracking-tight text-gray-900">
+            <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">
               Placement Management,<br />
               <span className="text-brand-500">Automated.</span>
             </h1>
@@ -53,7 +53,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="mt-24 grid grid-cols-3 gap-8">
+          <div className="mt-14 grid grid-cols-1 gap-4 sm:mt-24 sm:grid-cols-3 sm:gap-8">
             {[
               {
                 title: 'For Students',
