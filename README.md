@@ -6,6 +6,7 @@ A full-stack campus placement management platform connecting **students, recruit
 
 ![PlacementHub — desktop](screenshots/desktop.png)
 ![PlacementHub — mobile](screenshots/mobile.png)
+![PlacementHub — admin dashboard (after demo login)](screenshots/dashboard.png)
 
 ---
 
@@ -66,7 +67,7 @@ placement-platform/
 │   └── shared/       # Shared types/validation
 ├── render.yaml       # Render Blueprint (API service + env contract)
 ├── docker-compose.yml
-├── screenshots/      # desktop.png + mobile.png (captured from the live site)
+├── screenshots/      # desktop.png, mobile.png, dashboard.png (captured from the live site)
 └── package.json      # npm workspaces + root scripts
 ```
 
