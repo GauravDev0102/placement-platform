@@ -7,8 +7,19 @@ import { AppModule } from './app.module';
 async function bootstrap() {
   const app = await NestFactory.create<NestExpressApplication>(AppModule);
 
+  // FRONTEND_URL may be a single origin or a comma-separated list.
+  // The public Vercel production alias is always allowed.
+  const allowedOrigins = [
+    'http://localhost:3000',
+    'https://placement-hub-kohl.vercel.app',
+    ...(process.env.FRONTEND_URL || '')
+      .split(',')
+      .map((origin) => origin.trim())
+      .filter(Boolean),
+  ];
+
   app.enableCors({
-    origin: process.env.FRONTEND_URL || 'http://localhost:3000',
+    origin: allowedOrigins,
     credentials: true,
   });
 
